@@ -41,11 +41,21 @@ Unter **Automatisch aufräumen** kannst du pro Postfach täglich, alle 7 oder al
 
 ## E-Mails finden
 
-Die Lupe durchsucht beim Tippen den geladenen Ordner. Die Suchtaste auf der Tastatur bestätigt die lokale Suche. Ab vier Buchstaben kann die App ein passendes Wort aus den geladenen Betreffzeilen vorschlagen, auch bei Tippfehlern. So wird etwa aus **sicherh** mit einem Tipp **Sicherheitswarnung**.
+Die Lupe durchsucht beim Tippen den geladenen Ordner mit dem aktuellen Filter. Ab vier Zeichen prüft die App auch offline gespeicherte Nachrichtentexte. Die Suchtaste auf der Tastatur bestätigt die lokale Suche.
+
+Bei einzelnen Wörtern ab vier Buchstaben schlägt **Meintest du …?** passende Ergänzungen oder Korrekturen vor. Dafür berücksichtigt die App Betreff, Absender, Empfänger, E-Mail-Adressen und lokal verfügbare Texte. Mit einem Tipp auf den Vorschlag wird etwa aus **sicherh** das Wort **Sicherheitswarnung**.
 
 **Auf dem Server suchen** ergänzt die lokalen Treffer im aktuellen Ordner. Manche Server finden nur ganze Wörter. Lokale Treffer bleiben sichtbar, auch wenn der Server keine passenden Nachrichten meldet. Bei **Alle Posteingänge** fragt die App alle Posteingänge ab und zeigt bis zu 100 Servertreffer je Konto.
 
-**Offline suchen** durchsucht die lokal verfügbaren Ordner nach Nachrichtentexten und Anhangsnamen.
+**Offline suchen** durchsucht auch die anderen lokal verfügbaren Ordner und bietet dort ebenfalls Korrekturen an. Bei Anhängen durchsucht die App nur die Dateinamen.
+
+## Filtern und sortieren
+
+Über den **Trichter** kannst du zum Beispiel nur ungelesene Nachrichten anzeigen. Bei aktivem Filter ist der Trichter rot ausgefüllt. Mit **Alle** hebst du den Filter auf.
+
+Tippe auf **Sortieren**, wähle **Alter**, **Absender**, **Betreff**, **Lesestatus** oder **Größe** und darunter die gewünschte Reihenfolge. Mit **Übernehmen** speicherst du deine Wahl. Bei der Sortierung nach Betreff überspringt die App Kürzel wie „AW:“ und „WG:“ am Anfang.
+
+Ziehe die Liste zum Aktualisieren nach unten.
 
 ## Startordner
 
