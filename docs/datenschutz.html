@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Welche Daten eMail NEXT für den Mailabruf verwendet, wie sie auf Android gespeichert werden und wie du den Zugriff beendest.">
+  <title>Datenschutz · eMail NEXT</title>
+  <link rel="icon" href="post.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="seite.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="./"><img src="post.svg" alt="" width="40" height="40">eMail NEXT</a>
+    <a class="github" href="https://github.com/ShakieVan/eMail-NEXT">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+    <article>
+      <p class="eyebrow">eMail NEXT · Stand 31. Dezember 2026</p>
+      <h1>Datenschutz</h1>
+      <p class="lead">eMail NEXT verbindet dein Android-Gerät direkt mit deinem Mailanbieter. Das Projekt betreibt keinen eigenen Server für deine Postfächer. Deine Mails werden weder für Werbung noch zum Trainieren von KI-Modellen genutzt.</p>
+      <h2>Welche Daten braucht die App?</h2>
+      <p>Die App verwendet die eingerichtete Adresse, die Servereinstellungen, Ordner, Absender und Empfänger, Betreff, Datum, Lesestatus, Texte und Anhänge. Damit zeigt sie dein Postfach an, meldet neue E-Mails und führt deine Aktionen aus. Dazu gehören Lesen, Suchen, Verschieben, Löschen, Antworten und Senden. Für Vorschläge beim Schreiben verwendet sie lokal geladene Adressen. Du kannst zusätzlich einen einzelnen Kontakt über Android auswählen.</p>
+      <h2>Was geschieht bei Google?</h2>
+      <p>Du wählst das Konto auf dem Gerät aus. Google prüft die Anmeldung und fragt nach deiner Zustimmung. Für den direkten Gmail-Zugriff über IMAP und SMTP verlangt Google die Berechtigung <code>https://mail.google.com/</code>. Sie umfasst auch das endgültige Löschen von Nachrichten. Die Google Play-Dienste verwalten die Zugriffsschlüssel. Die App speichert diese Schlüssel nicht dauerhaft und fragt bei der Google-Kontoauswahl kein Google-Passwort ab.</p>
+      <p>Die Verwendung und Weitergabe von Informationen aus Google APIs erfolgt gemäß der <a href="https://developers.google.com/terms/api-services-user-data-policy?hl=de">Richtlinie zu Nutzerdaten für Google API-Dienste</a> einschließlich der Vorgaben zur eingeschränkten Nutzung („Limited Use“). Die App verkauft keine Nutzerdaten und übermittelt keine Postfachinhalte an den Entwickler.</p>
+      <h2>Verbindungen und Freigaben</h2>
+      <p>Der Mailabruf und Versand erfolgen über verschlüsselte Verbindungen zum jeweiligen Anbieter, je nach Einstellung auch im Hintergrund. Bei einer Serversuche erhält der betroffene Anbieter den Suchbegriff. Bei einer Suche in allen Konten können das mehrere Anbieter sein. Versendete Nachrichten und Anlagen gelangen über den Mailanbieter zu den gewählten Empfängern.</p>
+      <p>Benachrichtigungen können Konto, Absender, Betreff und Vorschau enthalten. Welche Informationen auf dem Sperrbildschirm erscheinen, stellst du unter Android ein. Öffnest du eine Anlage in einer anderen App, erhält diese Zugriff auf eine vorübergehende unverschlüsselte Kopie. Die Löschung ist nach 30 Minuten vorgesehen und kann sich durch Android verzögern. Selbst exportierte Dateien bleiben am gewählten Speicherort.</p>
+      <h2>Was bleibt auf deinem Gerät?</h2>
+      <p>Zugangsdaten, Kontoeinstellungen, lokal gespeicherte Textentwürfe sowie Offline-Kopien vollständiger Mails und Anhänge sind mit Schlüsseln des Android-Keystores verschlüsselt. Kopfzeilen, Vorschauen, Ordnernamen, Suchtreffer und ausstehende Aktionen liegen in der privaten App-Datenbank ohne zusätzliche Verschlüsselung. Android-Sicherungen der App-Daten sind deaktiviert.</p>
+      <p>Es gibt keine allgemeine lokale Löschfrist. Daten können über den eingestellten Abrufzeitraum hinaus erhalten bleiben. Unter <strong>Offline-Speicher → Kopien entfernen</strong> löschst du gespeicherte Nachrichteninhalte und Anhänge vom Gerät. Die Frist für einen Ordner wie TEMP stellst du beim Anbieter ein.</p>
+      <h2>Zugriff beenden und Daten löschen</h2>
+      <p>Mit <strong>Kontoeinstellungen → Konto entfernen</strong> löschst du die lokale Einrichtung samt zugehörigen Daten, Entwürfen und ausstehenden Aktionen. Das Postfach beim Anbieter bleibt erhalten. Bei einem Google-Konto fordert die App zusätzlich den Widerruf an. Falls das fehlschlägt oder du das Konto nur lokal entfernst, kannst du den Zugriff jederzeit unter <a href="https://myaccount.google.com/connections">Verbindungen deines Google-Kontos</a> beenden. Den lokalen Speicher der gesamten App kannst du auch in den Android-Einstellungen löschen.</p>
+      <h2>Updates und diese Website</h2>
+      <p>Die veröffentlichte App prüft beim Start standardmäßig höchstens einmal täglich auf GitHub, ob ein Update verfügbar ist. Unter <strong>Updates</strong> kannst du die automatische Prüfung ausschalten. Beim Abruf erhält GitHub technische Verbindungsdaten wie die IP-Adresse und die App-Version. Die App übermittelt dabei keine Postfachdaten. Der Download beginnt erst auf deinen Wunsch.</p>
+      <p>Diese Seiten werden über GitHub Pages bereitgestellt. GitHub protokolliert dafür unter anderem die IP-Adresse. Diese Website setzt keine eigenen Analyse- oder Werbedienste ein. Mehr dazu in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
+      <h2>Kontakt</h2>
+      <p>Projektbetreiber ist <a href="https://github.com/ShakieVan">ShakieVan</a>. Für Fragen zum Google-Zugriff kannst du die Supportadresse auf dem Google-Freigabebildschirm verwenden. Die <a href="https://github.com/ShakieVan/eMail-NEXT/issues">Projektseite für Rückfragen</a> ist öffentlich. Bitte veröffentliche dort keine Anmeldedaten, Adressen oder Mailinhalte.</p>
+    </article>
+  </main>
+  <footer>
+    <a href="./">eMail NEXT</a>
+    <a href="datenschutz.html">Datenschutz</a>
+    <a href="nutzung.html">Nutzungsbedingungen</a>
+    <a href="https://github.com/ShakieVan/eMail-NEXT/issues">Kontakt auf GitHub</a>
+  </footer>
+</body>
+</html>
