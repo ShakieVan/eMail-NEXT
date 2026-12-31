@@ -13,9 +13,15 @@ eMail NEXT bündelt mehrere IMAP-Postfächer. Neue Nachrichten kannst du direkt 
 
 ## Ein Postfach offline mitnehmen
 
-Tippe unter **⋮ → Einstellungen → Offline-Speicher** auf dein Postfach. Dort kannst du ab Version 0.7.0 alle Ordner oder einzelne Ordner mit Anhängen herunterladen. Die Funktion ist anfangs ausgeschaltet. Beim Einrichten ist **Nur WLAN** vorausgewählt. Auf Wunsch läuft der Abruf nur am Ladegerät.
+Öffne **⋮ → Einstellungen → Offline-Speicher** und wähle dein Postfach. Der Offline-Abruf ist anfangs ausgeschaltet. Beim Einrichten ist **Nur im WLAN** vorausgewählt. Auf Wunsch läuft der Abruf nur am Ladegerät.
 
-Nach dem Start siehst du die Anzahl der gespeicherten E-Mails, die Datenmenge und nach den ersten Downloads eine geschätzte Restzeit. Du kannst pausieren und fortsetzen. Dieser Abruf erfasst auch ältere E-Mails außerhalb des eingestellten Zeitraums. Pro Nachricht gilt eine Grenze von 20 MiB. Übersprungene Nachrichten werden separat gezählt. Die Offline-Kopien folgen den Änderungen auf dem Server, einschließlich Löschungen.
+1. Wähle **Zeitraum des Kontos → 2 Jahre** oder stelle unter **Individuell** Jahre, Monate und Tage ein. Die Vorschau zeigt den ersten eingeschlossenen Empfangstag. Seit Version 0.8.0 gilt derselbe Zeitraum für die normale Anzeige und den Offline-Abruf.
+2. Unter **Maximale Offline-Größe pro E-Mail** wählst du eine Grenze für die komplette Nachricht einschließlich Anhängen. Voreingestellt sind 20 MiB. Mit **Unbegrenzt** entfällt diese Grenze.
+3. Wähle alle Ordner oder einzelne Ordner aus. Tippe auf **Übernehmen** oder beim ersten Mal auf **Offline-Abruf starten**.
+
+Für das gesamte Postfach wählst du **Alle**, **Unbegrenzt** und **Alle Ordner, auch neue**. Das kann viel Speicher und Datenvolumen beanspruchen.
+
+Nach dem Start siehst du den Fortschritt im gewählten Zeitraum und nach den ersten Downloads eine geschätzte Restzeit. Du kannst pausieren und fortsetzen. Bereits gespeicherte ältere Mails bleiben beim Verkürzen des Zeitraums über die Offline-Suche verfügbar. Der Abgleich kann auf dem Server gelöschte Nachrichten auch lokal entfernen.
 
 Gib in der Suche einen Begriff ein und tippe auf **Offline suchen**, um alle lokalen Ordner nach Nachrichtentexten und Anhangsnamen zu durchsuchen.
 
