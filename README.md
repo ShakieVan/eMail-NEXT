@@ -11,6 +11,14 @@ eMail NEXT bündelt mehrere IMAP-Postfächer. Neue Nachrichten kannst du direkt 
 3. Unter **Synchronisierung → Synchronisierungszeitplan → Abrufintervall** kannst du Push, manuelle Abfrage oder ein Zeitintervall wählen. Speichere die Einstellungen.
 4. Über **⋮ → Einstellungen → Hinweis zum Sofortabruf** lässt sich die Android-Kategorie **Sofortabruf** dauerhaft ausblenden. Lass **Neue E-Mails** eingeschaltet.
 
+## Ein Postfach offline mitnehmen
+
+Tippe unter **⋮ → Einstellungen → Offline-Speicher** auf dein Postfach. Dort kannst du ab Version 0.7.0 alle Ordner oder einzelne Ordner mit Anhängen herunterladen. Die Funktion ist anfangs ausgeschaltet. Beim Einrichten ist **Nur WLAN** vorausgewählt. Auf Wunsch läuft der Abruf nur am Ladegerät.
+
+Nach dem Start siehst du die Anzahl der gespeicherten E-Mails, die Datenmenge und nach den ersten Downloads eine geschätzte Restzeit. Du kannst pausieren und fortsetzen. Dieser Abruf erfasst auch ältere E-Mails außerhalb des eingestellten Zeitraums. Pro Nachricht gilt eine Grenze von 20 MiB. Übersprungene Nachrichten werden separat gezählt. Die Offline-Kopien folgen den Änderungen auf dem Server, einschließlich Löschungen.
+
+Gib in der Suche einen Begriff ein und tippe auf **Offline suchen**, um alle lokalen Ordner nach Nachrichtentexten und Anhangsnamen zu durchsuchen.
+
 ## Startordner
 
 Unter **⋮ → Einstellungen → Startordner** wählst du die Ansicht für den nächsten App-Start. Neben **Alle Posteingänge** stehen der zuletzt geöffnete Ordner und deine Favoriten zur Auswahl. Tippe auf ein Postfach, um einen beliebigen Ordner daraus zu wählen. Fehlt der gewählte Ordner später, öffnet sich der Posteingang dieses Kontos.
