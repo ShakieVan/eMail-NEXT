@@ -23,7 +23,29 @@ Für das gesamte Postfach wählst du **Alle**, **Unbegrenzt** und **Alle Ordner,
 
 Nach dem Start siehst du den Fortschritt im gewählten Zeitraum und nach den ersten Downloads eine geschätzte Restzeit. Du kannst pausieren und fortsetzen. Bereits gespeicherte ältere Mails bleiben beim Verkürzen des Zeitraums über die Offline-Suche verfügbar. Der Abgleich kann auf dem Server gelöschte Nachrichten auch lokal entfernen.
 
-Gib in der Suche einen Begriff ein und tippe auf **Offline suchen**, um alle lokalen Ordner nach Nachrichtentexten und Anhangsnamen zu durchsuchen.
+## Nur das Handy aufräumen
+
+Öffne **⋮ → Einstellungen → Offline-Speicher** und wähle das Postfach. Übernimm zuerst Änderungen an Zeitraum, Größe und Ordnerauswahl. Tippe unter **Offline-Speicher aufräumen** auf **Jetzt prüfen**. Du siehst vorab die Anzahl und Größe der Kopien. Erst **Vom Gerät entfernen** gibt den Speicher frei.
+
+Die App wählt eine Kopie aus, wenn **mindestens eine** dieser Bedingungen zutrifft.
+
+- Die Mail wurde vor dem ersten Tag des gewählten Zeitraums empfangen.
+- Die gesamte Mail einschließlich kodierter Anhänge überschreitet die eingestellte Offline-Größe.
+- Der Ordner gehört nicht mehr zur Auswahl für den Offline-Abruf.
+
+Mit **2 Jahre**, **Unbegrenzt** und **Alle Ordner, auch neue** erfasst die Bereinigung nur ältere Mails. Die Prüfung braucht Internet. Sie gleicht die Nachrichtenkennungen im Lesemodus mit dem Server ab. Bei unklarer Zuordnung bleibt die Kopie erhalten. Entfernt werden lokale Nachrichteninhalte und zugehörige Anhänge. Kopfzeilen, Vorschauen, separat gespeicherte Dateien und die Originale beim Anbieter bleiben erhalten.
+
+Unter **Automatisch aufräumen** kannst du pro Postfach täglich, alle 7 oder alle 30 Tage aufräumen lassen. Voreingestellt ist **Aus**. Die Automatik verwendet die jeweils gespeicherten Regeln ohne weitere Rückfrage. Sie läuft erstmals nach dem gewählten Intervall und nur bei aktivem Offline-Abruf. Die Vorgaben für WLAN und Ladegerät gelten auch hier. Android kann den Lauf verzögern.
+
+**Alle Offline-Kopien entfernen** betrifft dagegen das gesamte Postfach auf diesem Gerät. Die **Aufbewahrungszeit** eines Ordners ist eine separate Funktion, die Nachrichten auch auf dem Server verschieben oder löschen kann.
+
+## E-Mails finden
+
+Die Lupe durchsucht beim Tippen den geladenen Ordner. Die Suchtaste auf der Tastatur bestätigt die lokale Suche. Ab vier Buchstaben kann die App ein passendes Wort aus den geladenen Betreffzeilen vorschlagen, auch bei Tippfehlern. So wird etwa aus **sicherh** mit einem Tipp **Sicherheitswarnung**.
+
+**Auf dem Server suchen** ergänzt die lokalen Treffer im aktuellen Ordner. Manche Server finden nur ganze Wörter. Lokale Treffer bleiben sichtbar, auch wenn der Server keine passenden Nachrichten meldet. Bei **Alle Posteingänge** fragt die App alle Posteingänge ab und zeigt bis zu 100 Servertreffer je Konto.
+
+**Offline suchen** durchsucht die lokal verfügbaren Ordner nach Nachrichtentexten und Anhangsnamen.
 
 ## Startordner
 
