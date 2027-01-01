@@ -2,14 +2,31 @@
 
 [Neueste Version und APK herunterladen](https://github.com/ShakieVan/eMail-NEXT/releases/latest)
 
-eMail NEXT bündelt mehrere IMAP-Postfächer. Neue Nachrichten kannst du direkt in der Benachrichtigung als gelesen markieren oder in einen Ordner verschieben.
+eMail NEXT bündelt mehrere IMAP-Postfächer. Neue Nachrichten kannst du direkt in der Benachrichtigung einsortieren, als gelesen markieren oder in den Papierkorb verschieben.
 
 ## Einrichtung
 
 1. Installiere die signierte APK auf einem Gerät ab Android 11. Tippe auf **Konto hinzufügen** und melde dich mit deinem eigenen Postfach an.
 2. Wähle unter **Schnell verschieben** einen vorhandenen Zielordner und gib ihm eine kurze Beschriftung. Eine Aufbewahrungszeit kannst du bei deinem Mailanbieter oder in der App einrichten.
 3. Unter **Synchronisierung → Synchronisierungszeitplan → Abrufintervall** kannst du Push, manuelle Abfrage oder ein Zeitintervall wählen. Speichere die Einstellungen.
-4. Über **⋮ → Einstellungen → Hinweis zum Sofortabruf** lässt sich die Android-Kategorie **Sofortabruf** dauerhaft ausblenden. Lass **Neue E-Mails** eingeschaltet.
+4. Über **⋮ → Einstellungen → Hinweis zum Sofortabruf** lässt sich die Android-Kategorie **Sofortabruf** dauerhaft ausblenden. Lass **Neue E-Mails** und **Verschieben und Rückgängig** eingeschaltet.
+
+## Neue E-Mails direkt bearbeiten
+
+Klappe die Benachrichtigung einer einzelnen Mail auf. Ab Version 0.11.0 findest du die Aktionen in dieser Reihenfolge.
+
+- **Doppelpfeil mit Ordnername** verschiebt die Mail in dein Schnellziel. Diese Taste erscheint nur, wenn du ein Ziel eingerichtet hast.
+- **Ordner mit Pfeil** öffnet die Ordnerauswahl des Kontos.
+- **Offener Briefumschlag** markiert die Mail als gelesen. Sie bleibt im Posteingang.
+- **Roter Papierkorb** verschiebt die Mail in den Papierkorb dieses Kontos. Fehlt die Zuordnung oder hat sie sich seit der Benachrichtigung geändert, bleibt die Mail im Eingang. Prüfe dann **Kontoeinstellungen → Papierkorb**.
+
+Nach dem Verschieben oder Löschen kannst du acht Sekunden lang auf **Rückgängig** tippen.
+
+## Wenn Benachrichtigungen verspätet ankommen
+
+Prüfe unter **⋮ → Einstellungen → Benachrichtigungen**, ob **App-Benachrichtigungen** und **Neue E-Mails** eingeschaltet sind. **Akku und Hintergrundabruf** führt zur App-Info. Wenn Android den Abruf verzögert, kannst du dort unter **Akku** die Hintergrundnutzung erlauben. Das kann den Akkuverbrauch erhöhen. Öffne die App anschließend einmal.
+
+Unter **Kontoeinstellungen → Synchronisierung** siehst du, wann die App den Posteingang zuletzt erfolgreich geprüft hat. Bei einem festen Abrufintervall kann die Meldung erst beim nächsten Abruf erscheinen.
 
 ## Ein Postfach offline mitnehmen
 
